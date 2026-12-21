@@ -1,0 +1,43 @@
+{
+  "id": "./",
+  "name": "أمان الفتاة الرقمي | GIRL DIGITAL SAFETY",
+  "short_name": "أمان الفتاة",
+  "description": "منصة أمان الفتاة الرقمي للتوعية والحماية الرقمية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#f4f8ff",
+  "theme_color": "#5267e8",
+  "categories": [
+    "education",
+    "security",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
