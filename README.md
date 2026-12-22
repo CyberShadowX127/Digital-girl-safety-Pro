@@ -4,7 +4,7 @@
 
 🌐 رابط المنصة
 
-https://a1x504687.github.io/Digital-Girl-Safety-Pro-/
+https://cybershadowx127.github.io/Digital-girl-safety-Pro/
 
 📱 التطبيق
 
